@@ -10,10 +10,7 @@
       "error",
       "ignorePackages"
     ],
-    "no-console": [
-      "warn", 
-      { "allow": ["log"] }
-    ]
+    "no-console": "off"
   },
   "parserOptions": {
     "ecmaVersion": "latest",
