@@ -4,7 +4,8 @@
   "description": "НИУ ВШЭ - ПСАПР-25-1 - Разработка на JavaScript - Итоговое домашнее задание - RPG игра",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "babel src -d dist"
   },
   "repository": {
     "type": "git",
@@ -21,5 +22,13 @@
   "bugs": {
     "url": "https://github.com/trouship/hse-js-final-task/issues"
   },
-  "homepage": "https://github.com/trouship/hse-js-final-task#readme"
+  "homepage": "https://github.com/trouship/hse-js-final-task#readme",
+  "dependencies": {
+    "core-js": "^3.51.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.29.17",
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17"
+  }
 }
