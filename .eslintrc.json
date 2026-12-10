@@ -9,6 +9,14 @@
     "import/extensions": [
       "error",
       "ignorePackages"
+    ],
+    "no-console": [
+      "warn", 
+      { "allow": ["log"] }
     ]
+  },
+  "parserOptions": {
+    "ecmaVersion": "latest",
+    "sourceType": "module"
   }
 }
