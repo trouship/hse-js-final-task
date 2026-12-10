@@ -4,5 +4,11 @@
     "browser": true,
     "node": true,
     "es2021": true
+  },
+  "rules": {
+    "import/extensions": [
+      "error",
+      "ignorePackages"
+    ]
   }
 }

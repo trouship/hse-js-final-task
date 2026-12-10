@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "babel src -d dist",
+    "build": "webpack --mode production",
     "lint": "eslint ."
   },
   "repository": {
@@ -19,7 +19,6 @@
   ],
   "author": "Ilya Lukyanov",
   "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/trouship/hse-js-final-task/issues"
   },
@@ -32,8 +31,16 @@
     "@babel/core": "^7.29.17",
     "@babel/preset-env": "^7.29.17",
     "@eslint/eslintrc": "^3.3.7",
+    "babel-loader": "^10.1.1",
+    "css-loader": "^7.1.5",
     "eslint": "^8.57.1",
     "eslint-config-airbnb-base": "^15.0.0",
-    "eslint-plugin-import": "^2.32.0"
+    "eslint-plugin-import": "^2.32.0",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.8",
+    "http-server": "^14.1.1",
+    "mini-css-extract-plugin": "^2.10.2",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3"
   }
 }
