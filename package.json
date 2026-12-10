@@ -1,0 +1,25 @@
+{
+  "name": "rpg-game",
+  "version": "1.0.0",
+  "description": "НИУ ВШЭ - ПСАПР-25-1 - Разработка на JavaScript - Итоговое домашнее задание - RPG игра",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trouship/hse-js-final-task.git"
+  },
+  "keywords": [
+    "console-game",
+    "javascript",
+    "nodejs"
+  ],
+  "author": "Ilya Lukyanov",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/trouship/hse-js-final-task/issues"
+  },
+  "homepage": "https://github.com/trouship/hse-js-final-task#readme"
+}
