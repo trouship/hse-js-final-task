@@ -52,13 +52,11 @@ export default class Player {
   moveLeft(distance) {
     const moveDistance = this.getDistanceOrSpeed(distance);
     this.position -= moveDistance;
-    console.log(`${this.name} смещается на ${moveDistance} влево`);
   }
 
   moveRight(distance) {
     const moveDistance = this.getDistanceOrSpeed(distance);
     this.position += moveDistance;
-    console.log(`${this.name} смещается на ${moveDistance} вправо`);
   }
 
   move(distance) {
@@ -130,6 +128,7 @@ export default class Player {
     if (this.position === enemy.position) {
       console.log(`${this.name} и ${enemy.name} на одной позиции, урон увеличен вдвое!`);
       enemy.moveRight(1);
+      console.log(`${enemy.name} отлетает на позицию ${enemy.position}!`);
       curDamage *= 2;
     }
 
@@ -171,19 +170,20 @@ export default class Player {
 
     const direction = Math.sign(enemy.position - this.position);
     this.move(distance * direction);
+    console.log(`${this.name} смещается на позицию ${this.position}`);
   }
 
   turn(players) {
     if (this.isDead()) {
       return;
     }
-    console.log(`Ходит ${this.name} (${this.description}, LIFE: ${this.life.toFixed(2)})`);
+    console.log(`Ходит ${this.name} (${this.description}, POS: ${this.position}, LIFE: ${this.life.toFixed(2)})`);
 
     const enemy = this.chooseEnemy(players);
     if (enemy === null) {
       return;
     }
-    console.log(`Он выбирает противника - ${enemy.name} (${enemy.description}, LIFE: ${enemy.life.toFixed(2)})`);
+    console.log(`Он выбирает противника - ${enemy.name} (${enemy.description}, POS: ${enemy.position}, LIFE: ${enemy.life.toFixed(2)})`);
 
     this.moveToEnemy(enemy);
     this.tryAttack(enemy);

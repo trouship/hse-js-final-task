@@ -38,5 +38,6 @@ export default class Archer extends Player {
       direction = 1;
     }
     this.move(step * direction);
+    console.log(`${this.name} смещается на позицию ${this.position}`);
   }
 }
