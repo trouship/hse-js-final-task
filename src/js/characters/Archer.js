@@ -17,7 +17,7 @@ export default class Archer extends Player {
   }
 
   getDamage(distance) {
-    if (distance > this.weapon.range) {
+    if (distance > this.weapon.range || distance <= 0) {
       return 0;
     }
 
