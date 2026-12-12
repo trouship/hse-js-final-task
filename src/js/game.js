@@ -5,16 +5,16 @@ import Dwarf from './characters/Dwarf.js';
 import Crossbowman from './characters/Crossbowman.js';
 import Demiurge from './characters/Demiurge.js';
 
-export default function play() {
-  const players = [
-    new Warrior(0, 'Алёша Попович'),
-    new Archer(2, 'Леголас'),
-    new Mage(4, 'Гендальф'),
-    new Dwarf(6, 'Гимли'),
-    new Crossbowman(8, 'Увар'),
-    new Demiurge(10, 'Демиург'),
-  ];
+const createDefaultPlayers = () => [
+  new Warrior(0, 'Алёша Попович'),
+  new Archer(2, 'Леголас'),
+  new Mage(4, 'Гендальф'),
+  new Dwarf(6, 'Гимли'),
+  new Crossbowman(8, 'Увар'),
+  new Demiurge(10, 'Демиург'),
+];
 
+export default function play(players = createDefaultPlayers()) {
   const alive = () => players.filter((player) => !player.isDead());
 
   let turnCounter = 0;
@@ -34,4 +34,5 @@ export default function play() {
   if (winner) {
     console.log(`Победитель: ${winner.name}`);
   }
+  return winner;
 }
