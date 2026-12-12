@@ -24,7 +24,7 @@ export default class Player {
   }
 
   getDamage(distance) {
-    if (distance > this.weapon.range) {
+    if (distance > this.weapon.range || distance <= 0) {
       return 0;
     }
 
@@ -62,6 +62,10 @@ export default class Player {
   }
 
   move(distance) {
+    if (distance === 0) {
+      return;
+    }
+
     if (distance < 0) {
       this.moveLeft(distance);
     } else {

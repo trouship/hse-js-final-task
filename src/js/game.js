@@ -15,22 +15,22 @@ const createDefaultPlayers = () => [
 ];
 
 export default function play(players = createDefaultPlayers()) {
-  const alive = () => players.filter((player) => !player.isDead());
+  const getAlivePlayers = () => players.filter((player) => !player.isDead());
 
   let turnCounter = 0;
-  while (alive().length > 1) {
+  while (getAlivePlayers().length > 1) {
     turnCounter += 1;
     console.log(`\nХод ${turnCounter}`);
-    console.log(`В живых: ${alive().map((player) => player.name).join(', ')}`);
+    console.log(`В живых: ${getAlivePlayers().map((player) => player.name).join(', ')}`);
 
     players.forEach((player) => {
-      if (!player.isDead() && alive().length > 1) {
+      if (!player.isDead() && getAlivePlayers().length > 1) {
         player.turn(players);
       }
     });
   }
 
-  const winner = alive()[0] ?? null;
+  const winner = getAlivePlayers()[0] ?? null;
   if (winner) {
     console.log(`Победитель: ${winner.name}`);
   }

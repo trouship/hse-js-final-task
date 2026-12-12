@@ -10,7 +10,8 @@
       "error",
       "ignorePackages"
     ],
-    "no-console": "off"
+    "no-console": "off",
+    "linebreak-style": "off"
   },
   "parserOptions": {
     "ecmaVersion": "latest",
